@@ -1,0 +1,19 @@
+# caches and outputs
+jgi_cache/
+jgi_proteins.faa
+jgi_proteins.errors.tsv
+*.annotated.tsv
+!test.annotated.tsv
+manifest.tsv
+missing.tsv
+*.faa
+*.zip
+
+# tokens -- never commit these
+jgi_token.txt
+.jgi_token
+*.token
+
+# python
+__pycache__/
+*.pyc
